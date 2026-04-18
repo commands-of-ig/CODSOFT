@@ -1,0 +1,49 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="eu.tutorials.myuniattendancetracker">
+
+    <!-- Internet permission for Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="MyUniAttendanceTracker"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- 🔐 LOGIN (Launcher Activity) -->
+        <activity
+            android:name=".ui.theme.auth.LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.theme.Student.ViewAttendanceActivity"/>
+
+        <!-- 📝 REGISTER -->
+        <activity
+            android:name=".ui.theme.auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- 🎓 STUDENT DASHBOARD -->
+        <activity
+            android:name=".ui.theme.Student.StudentDashboardActivity"
+            android:exported="false" />
+
+        <!-- 👨‍🏫 INSTRUCTOR DASHBOARD -->
+        <activity
+            android:name=".ui.theme.Instructor.InstructorDashboardActivity"
+            android:exported="false" />
+        <!-- 👨‍🏫 INSTRUCTOR CREATING COURSE -->
+        <activity android:name=".ui.theme.Instructor.CreateCourseActivity" />
+        <!-- 👨‍🏫 INSTRUCTOR MANAGE STUDENTS -->
+        <activity android:name=".ui.theme.Instructor.ManageStudentsActivity" />
+        <!-- 👨‍🏫 INSTRUCTOR STUDENT ROSTER -->
+        <activity android:name=".ui.theme.Instructor.StudentRosterActivity" />
+
+    </application>
+
+</manifest>

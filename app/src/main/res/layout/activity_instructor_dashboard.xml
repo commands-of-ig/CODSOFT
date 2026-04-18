@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 🔝 TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/helloText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello"
+            android:textSize="28sp"
+            android:textColor="#000000"
+            android:fontFamily="cursive"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✖"
+            android:textColor="#FF0000"
+            android:textSize="22sp"
+            android:background="@android:color/transparent"/>
+    </LinearLayout>
+
+    <!-- 🔲 TOP SPACE -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- 🎯 CENTER BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/createCourseBtn"
+            android:background="#F58E27"
+            android:text="Create Course"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/manageStudentsBtn"
+            android:background="#047DE0"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:text="Manage Students"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/rosterBtn"
+            android:layout_width="257dp"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000080"
+            android:background="#D4AF08"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Student Roster" />
+
+    </LinearLayout>
+
+    <!-- 🔲 BOTTOM SPACE -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

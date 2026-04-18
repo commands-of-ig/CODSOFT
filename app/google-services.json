@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552434965538",
+    "project_id": "myuniattendancetracker",
+    "storage_bucket": "myuniattendancetracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552434965538:android:9b88eece174dde5dd5fe7b",
+        "android_client_info": {
+          "package_name": "eu.tutorials.myuniattendancetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzXyiiJ8zpn1doS4-YTXME-q8dPiCa3Lg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
